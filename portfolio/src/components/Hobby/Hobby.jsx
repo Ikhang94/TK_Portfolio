@@ -20,7 +20,7 @@ const Hobby = () => {
                 <Card             
                     Icon={MdGames}
                     title={"Jeux vidéos"}
-                    resume={`Je joue régulièrement à des jeux de stratégies comme Civilisation 6, Europa Universalis 4 ou Total war Warhammer 3`}
+                    resume={`Je joue régulièrement à des jeux de stratégie comme Civilisation 6, Europa Universalis 4 ou Total war Warhammer 3`}
                     desc={`Les jeux vidéo ont toujours été une source d'attrait particulière pour moi, notamment les jeux de stratégie, 
                     car ils offrent un mélange captivant d'intelligence, de réflexion et d'adrénaline. En effet, qu'il s'agisse de la 
                     gestion d'une civilisation, d'une ville ou d'une armée, ils nécessitent souvent une planification minutieuse, 
@@ -33,7 +33,7 @@ const Hobby = () => {
                 <Card             
                     Icon={GiNinjaHeroicStance}
                     title={"Manga/Anime"}
-                    resume={`J'adore le Japon notamment la façon de vivre de ses habitants mais surtout j'adore les Mangas/Animes`}
+                    resume={`J'adore le Japon notamment les coutumes des Japonais, mais surtout, j'adore les Mangas et Animes`}
                     desc={`Le Japon, pays fascinant à bien des égards, exerce sur moi une attraction profonde et durable. Parmi ses nombreux 
                     aspects, la richesse de sa culture populaire, notamment à travers ses mangas et ses animes, m'a particulièrement captivé. 
                     En effet, ils offrent des récits souvent captivants et très diversifiés, qu'il s'agisse de fantasy, de science-fiction, 
@@ -50,8 +50,7 @@ const Hobby = () => {
                 <Card             
                     Icon={GiSpellBook }
                     title={"Heroic Fantasy"}
-                    resume={`J'aime beacoup lire de l'heroic Fantasy afin de m'immerger dans un univers rempli d'épée et de magie comme l'univers de 
-                    Tolkien`}
+                    resume={`J'aime beaucoup lire de l'heroic Fantasy afin de m'immerger dans un univers rempli d'épée et de magie comme l'univers de Tolkien`}
                     desc={`L'héroic fantasy est un genre littéraire et artistique qui m'attire et me captive pour plusieurs raisons profondes.
                     Tout d'abord, l'héroic fantasy offre un monde imaginaire riche en aventures épiques, empreint de magie, 
                     de créatures fantastiques et de héros légendaires. Ce mélange de merveilleux et de mythologie crée un univers captivant, 

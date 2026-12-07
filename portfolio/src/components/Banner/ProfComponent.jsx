@@ -1,6 +1,6 @@
 import React from 'react'
 import styled from 'styled-components';
-import { FaLinkedinIn } from "react-icons/fa";
+import { FaLinkedinIn,  FaGithub} from "react-icons/fa";
 import {Slide} from 'react-awesome-reveal';
 
 const ProfComponent = () => {
@@ -15,24 +15,31 @@ const ProfComponent = () => {
               </h4>
               <h1 className="green">CAO Thien-Khang</h1>
               <p>
-              Je suis quelqu'un qui s'est passionné pour l'informatique en raison de son côté créatif. 
-              Ce domaine offre de nombreuses possibilités pour créer des sites web, des applications ou des logiciels uniques 
-              et différents. C'est pourquoi j'ai choisi de me spécialiser dans ce domaine en commençant par un BTS SNIR 
-              (Systèmes Numériques Informatiques et Réseaux) où j'ai acquis les bases du développement web, de la programmation orientée objet 
-              et des réseaux. Après l'obtention de mon BTS, j'ai décidé de rejoindre l'école Epitech en MSC-Pro, attiré par leur pédagogie axée
-               sur "Apprendre à Apprendre", où l'apprentissage se fait principalement par la pratique à travers des projets 
-               concrets plutôt que par des cours théoriques. Dans le cadre de ce cursus, j'ai effectué une alternance de 3 ans qui m'a permis d'acquérir 
-               une expérience dans le monde du travail. Etant donné que mes études et mon alternance se terminent vers fin Septembre, je recherche un emploi
-               dans le domaine de l'informatique.
+                Je suis quelqu'un qui s'est passionné pour l'informatique en raison de son côté créative. 
+                Ce domaine offre de nombreuses possibilités pour créer des sites web, des applications ou des logiciels uniques et différents. 
+                C'est pourquoi j'ai choisi de me spécialiser dans ce domaine, en commençant par un BTS SNIR (Systèmes Numériques Informatiques et Réseaux) 
+                où j'ai acquis les bases du développement web, de la programmation orientée objet et des réseaux. Après l'obtention de mon BTS, 
+                j'ai décidé de rejoindre l'école Epitech en MSC-Pro, attiré par leur pédagogie axée sur « apprendre à apprendre », 
+                où l'apprentissage se fait principalement par la pratique, à travers des projets concrets, plutôt que par des cours théoriques. 
+                Dans le cadre de ce cursus, j'ai effectué une alternance de deux ans qui m'a permis d'acquérir une expérience dans le monde du travail. 
+                En effet, j'ai participé à la création et à l'évolution de modules applicatifs et d'applications web. 
+                De plus, j'ai acquis une autonomie et une adaptabilité qui me permettent de faire face à n'importe quelle situation. 
+                Actuellement, depuis septembre 2026, je recherche un emploi dans le domaine de l'informatique et 
+                je suis disposé à mettre mes compétences techniques au service d'autrui.
               </p>
-              <button><a href="CAO Thien-khang CV Développeur web.pdf">Voir mon CV</a></button>
+              <button><a href="CAO Thien-khang CV Développeur Fullstack .pdf">Voir mon CV</a></button>
               <Social>
-                  <p>Regarder mes...</p>
+                  <p>Regarder ...</p>
                   <div className="social-icons">
                   <span>
-                      <a href="https://www.linkedin.com/in/thien-khang-cao/">
-                      <FaLinkedinIn />
-                      </a>
+                    <a href="https://www.linkedin.com/in/thien-khang-cao/">
+                    <FaLinkedinIn />
+                    </a>
+                  </span>
+                  <span>
+                    <a href='https://github.com/Ikhang94'>
+                    <FaGithub/>
+                    </a>
                   </span>
                   </div>
               </Social>

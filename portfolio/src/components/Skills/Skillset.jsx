@@ -33,6 +33,22 @@ let data = [
     name : "MySQL"
   },
   {
+    img : "skills/postgresql.svg",
+    name : "PostgreSQL"
+  },
+  {
+    img : "skills/angular.svg",
+    name : "Angular"
+  },
+  {
+    img : "skills/vue_js.svg",
+    name : "Vue.js"
+  },
+  {
+    img : "skills/spring_boot.svg",
+    name : "Springboot"
+  },
+  {
     img : "skills/mongodb.svg",
     name : "Mongodb"
   },
@@ -67,9 +83,18 @@ let data = [
   {
     img : "skills/docker.svg",
     name : "Docker"
-  },  {
+  },  
+  {
     img : "skills/arduino.svg",
     name : "Arduino"
+  },
+  {
+    img : "skills/vb_net.svg",
+    name : "Visual Basic"
+  },
+  {
+    img : "skills/pyramid.svg",
+    name : "Pyramid"
   }
 ];
 
