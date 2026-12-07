@@ -27,7 +27,7 @@ const ProfComponent = () => {
                 Actuellement, depuis septembre 2026, je recherche un emploi dans le domaine de l'informatique et 
                 je suis disposé à mettre mes compétences techniques au service d'autrui.
               </p>
-              <button><a href="CAO Thien-khang CV Développeur Fullstack .pdf">Voir mon CV</a></button>
+              <button><a href="CAO Thien-khang CV Développeur Fullstack.pdf">Voir mon CV</a></button>
               <Social>
                   <p>Regarder ...</p>
                   <div className="social-icons">
